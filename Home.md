@@ -8,4 +8,4 @@ The user guide may be found at https://javahexeditor.sourceforge.io./.
 
 # Magic Lantern Usage
 
-Instructions for how this open source plugin may be used with Magic Lantern can be found at 
+Instructions for how this open source plugin may be used with Magic Lantern can be found at [Java Hex Editor](https://github.com/magic-lantern-studio/mle-documentation/wiki/Java-Hex-Editor).
